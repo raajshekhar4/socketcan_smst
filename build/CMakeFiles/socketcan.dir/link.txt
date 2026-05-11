@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/socketcan.dir/src/main.cpp.o CMakeFiles/socketcan.dir/src/candev.cpp.o CMakeFiles/socketcan.dir/src/canutils.cpp.o -o socketcan   -L/usr/local/lib  -Wl,-rpath,/usr/local/lib -lnl-genl-3 -lnl-3 

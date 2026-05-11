@@ -1,0 +1,3 @@
+/home/pheonix/Documents/socketcan/build/CMakeFiles/socketcan.dir
+/home/pheonix/Documents/socketcan/build/CMakeFiles/edit_cache.dir
+/home/pheonix/Documents/socketcan/build/CMakeFiles/rebuild_cache.dir
